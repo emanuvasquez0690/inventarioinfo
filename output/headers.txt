@@ -1,0 +1,3 @@
+Could not find platform independent libraries <prefix>
+Total de columnas: 0
+
